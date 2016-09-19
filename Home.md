@@ -486,8 +486,4 @@ Retrieved from
 
 //////////////////////////////////////////////////////////////////////////////////////////
 
-# 下载
-
-我整理的CSharpGL已在GitHub开源，欢迎对OpenGL有兴趣的同学加入（[https://github.com/bitzhuwei/CSharpGL](https://github.com/bitzhuwei/CSharpGL)）
-
 &nbsp;
