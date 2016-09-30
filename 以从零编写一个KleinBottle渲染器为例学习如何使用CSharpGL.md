@@ -230,7 +230,7 @@ Klein Bottle是个著名的三维模型，可以用一个公式来计算它的�
 
 &nbsp;
 
-## 索引属性缓存
+### 索引属性缓存
 
 每个渲染器(Renderer)都需要一个索引缓存。索引缓存告诉GPU，顶点属性缓存里的数据是按怎样的顺序依次渲染的。本例用最简单的索引缓存`ZeroIndexBuffer`。`ZeroIndexBuffer`用`glDrawArrays()`这个OpenGL指令来渲染。
 
