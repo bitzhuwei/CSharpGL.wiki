@@ -1,5 +1,3 @@
-<span style="font-size: 18px; font-family: 'Microsoft YaHei';">CSharpGL(34)以从零编写一个KleinBottle渲染器为例学习如何使用CSharpGL</span>
-
 # 开始
 
 本文用step by step的方式，讲述如何使用[CSharpGL](https://github.com/bitzhuwei/CSharpGL)渲染一个Klein Bottle，从而得到下图所示的图形。你会看到这并不困难。
