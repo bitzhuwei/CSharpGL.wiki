@@ -296,7 +296,7 @@ Klein Bottle是个著名的三维模型，可以用一个公式来计算它的�
 </div>
 
 &nbsp;
-
+ 你注意到这里有个`AttributeNameMap`对象，它指定了shader中的in属性与`IBufferable`模型中的顶点属性的对应关系。有了这个map，`Renderer`才能把shader和模型关联起来。
 ## Override渲染功能
 
 对于每个具体的Renderer，或多或少都有各自的特殊设定。因此需要override DoRender();方法。此方法完成了真正执行渲染的功能。
