@@ -131,7 +131,7 @@ Model Matrix负责将模型从Model Space变换到World Space。
 
 &nbsp;<span class="cnblogs_code">worldPos.w</span>&nbsp;必然是1。
 
-对模型的操作顺序应当为rotation -&gt; scale -&gt; ranslate。
+对模型的操作顺序应当为rotation -&gt; scale -&gt; translate。
 
 # View/Eye/Camera Space
 
