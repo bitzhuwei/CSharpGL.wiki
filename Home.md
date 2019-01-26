@@ -5,3 +5,4 @@ Welcome to the CSharpGL wiki!
 [讲讲清楚OpenGL坐标变换](https://github.com/bitzhuwei/CSharpGL/wiki/%E8%AE%B2%E8%AE%B2%E6%B8%85%E6%A5%9AOpenGL%E5%9D%90%E6%A0%87%E5%8F%98%E6%8D%A2)  
 [拾取VBO里的图元](https://github.com/bitzhuwei/CSharpGL/wiki/%E6%8B%BE%E5%8F%96VBO%E9%87%8C%E7%9A%84%E5%9B%BE%E5%85%83)  
 [创建和使用VBO的最佳方式](https://github.com/bitzhuwei/CSharpGL/wiki/%E5%88%9B%E5%BB%BA%E5%92%8C%E4%BD%BF%E7%94%A8VBO%E7%9A%84%E6%9C%80%E4%BD%B3%E6%96%B9%E5%BC%8F)  
+[提高渲染场景的效率？](https://github.com/bitzhuwei/CSharpGL/wiki/提高渲染场景的效率？)
